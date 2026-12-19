@@ -24,6 +24,27 @@ Sistemas web e mobile que apoiam a operação e o relacionamento com clientes e 
 
 ---
 
+## Sobre a Aurora EADI
+
+Localizada no Polo Industrial de Manaus e inaugurada em maio de 2000, a Aurora EADI atua com armazenagem e movimentação de mercadorias em estação aduaneira interior, com armazém alfandegado e transporte dedicado. Fica a 7 km do porto Super Terminais e a 22 km do Aeroporto Eduardo Gomes.
+
+<div align="center">
+
+| 75.000 m² | 4.000 | 2.000 TEU | 24 h |
+| :---: | :---: | :---: | :---: |
+| de área total | posições porta-paletes | de capacidade no pátio | de monitoramento |
+
+</div>
+
+## Serviços
+
+- **Armazém alfandegado**, inclusive com anuência da Anvisa
+- **Soluções em transporte**, com frota rastreada por satélite
+- **Projetos especiais** e serviços customizados
+- **Regimes aduaneiros:** trânsito aduaneiro, admissão e exportação temporária, entreposto, drawback e DAC
+
+---
+
 <div align="center">
 
 ### Portal do Cliente
@@ -37,5 +58,15 @@ Agendamento de retirada de contêineres com mais agilidade, segurança e control
 <br><br>
 
 [**Ver o repositório →**](https://github.com/Aurora-EADI/Portal-Cliente)
+
+</div>
+
+---
+
+<div align="center">
+
+[Site](https://www.auroramanaus.com.br/) · [Instagram](https://instagram.com/auroraeadimanaus/) · [LinkedIn](https://linkedin.com/company/aurora-eadi-da-amaz%C3%B4nia) · [Contato](https://www.auroramanaus.com.br/contato)
+
+Rua Ministro João Gonçalves de Araújo, 472 · Distrito Industrial · Manaus/AM · +55 92 3614-8800
 
 </div>
